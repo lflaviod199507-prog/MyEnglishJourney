@@ -1,0 +1,10 @@
+MY ENGLISH JOURNEY - UNIDADE GREETINGS
+
+1. Extraia o ZIP.
+2. Abra index.html para testar o Roadmap.
+3. Clique na etapa 1 (Greetings), ou abra atividades/greetings/index.html.
+4. Para publicar, envie todos os arquivos e pastas do ZIP ao mesmo repositório GitHub Pages, mantendo a estrutura.
+5. O progresso fica no localStorage do navegador. Após completar as 3 atividades, a etapa Greetings aparece concluída no Roadmap.
+6. A imagem principal está incorporada no index.html.
+
+Esta é uma demonstração sem autenticação nem banco de dados.
